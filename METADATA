@@ -8,11 +8,12 @@ third_party {
     type: HOMEPAGE
     value: "https://pyee.readthedocs.io/"
   }
-  url {
-    type: GIT
-    value: "https://github.com/jfhbrook/pyee"
+  identifier {
+    type: "Git"
+    value: "https://github.com/jfhbrook/pyee.git"
+    version: "0078dc71fafb4620a52d849acac01906f4d29518"
+    closest_version: "9.0.4"
   }
-  version: "9.0.4"
   last_upgrade_date { year: 2022 month: 7 day: 26 }
   license_type: NOTICE
 }
